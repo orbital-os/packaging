@@ -42,7 +42,7 @@ Build-Depends: cmake,
                bubblewrap,
                xdg-dbus-proxy
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/dot-webkit
+Homepage: https://github.com/dot-linux/orbital-webkit
 
 Package: orbital-webkit
 Architecture: any
