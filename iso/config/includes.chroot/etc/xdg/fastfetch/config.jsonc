@@ -1,7 +1,7 @@
 {
   "logo": {
     "type": "file",
-    "source": "/usr/share/dot/fastfetch/logo.txt",
+    "source": "/usr/share/orbital/fastfetch/logo.txt",
     "color": {
       "1": "38;2;230;237;247"
     },

@@ -1,4 +1,4 @@
-dot-logo /usr/share/plymouth/themes/
-dot-text /usr/share/plymouth/themes/
+orbital-logo /usr/share/plymouth/themes/
+orbital-text /usr/share/plymouth/themes/
 grub/dot /usr/share/grub/themes/
-debian/dot-plymouth-theme.cfg /etc/default/grub.d/
+debian/orbital-plymouth-theme.cfg /etc/default/grub.d/

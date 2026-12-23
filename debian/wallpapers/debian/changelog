@@ -1,11 +1,11 @@
-dot-wallpapers (1.0-1) UNRELEASED; urgency=medium
+orbital-wallpapers (1.0-1) UNRELEASED; urgency=medium
 
   * Move the packaging to https://github.com/dot-linux/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:34 +0800
 
-dot-wallpapers (0.5) UNRELEASED; urgency=low
+orbital-wallpapers (0.5) UNRELEASED; urgency=low
 
   * Initial release (Dot)  <reionwong@gmail.com>
 

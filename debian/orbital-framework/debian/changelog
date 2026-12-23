@@ -1,0 +1,12 @@
+orbital-framework (1.0-1) UNRELEASED; urgency=medium
+
+  * Move the packaging to https://github.com/dot-linux/packaging.
+  * Version every Dot package 1.0.
+
+ -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:33 +0800
+
+orbital-framework (0.7) UNRELEASED; urgency=high
+
+  * Initial release (Dot)  <reionwong@gmail.com>
+
+ -- Reion Wong <reionwong@gmail.com>  Mon, 27 Dec 2021 11:12:27 +0800

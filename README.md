@@ -14,8 +14,8 @@ no packaging of their own; it all lives here.
 Check out the projects next to this repository, under their repository names:
 
 ```
-dot-framework/
-dot-core/
+orbital-framework/
+orbital-core/
 ...
 packaging/
 ```
@@ -25,7 +25,7 @@ Install the build tools, then build:
 ```shell
 sudo apt install devscripts equivs --no-install-recommends
 debian/build.sh --install               # every package, in dependency order
-debian/build.sh dot-core settings  # just these
+debian/build.sh orbital-core settings  # just these
 ```
 
 Packages are built in the order of the Build-Depends and Depends in their
@@ -36,19 +36,19 @@ against it; without it, those must already be installed.
 Each package is built from its checkout's committed HEAD, as a
 `3.0 (quilt)` source package with a `.orig.tar.xz` exported by `git archive`.
 A `debian/<project>/vendor` file names untracked trees of the checkout that go
-into that tarball as well, such as the Skia sources dot-toolkit's
+into that tarball as well, such as the Skia sources orbital-toolkit's
 `scripts/fetch-skia.sh` fetches; a line starting with `!` leaves a path out.
 Source and binary packages land in `out/debian/`. With `--snapshot`, each
 package is versioned after its checkout's commit, such as
 `1.0~git20261020120000.1a2b3c4-1`. The `~` puts snapshots before the release
 in `versions`, so it should name the next release, not the last one.
 
-dot-ghostty-vt, libghostty-vt as a static library that only
-dot-terminal's build uses, has no checkout: it is built from the release
-tarballs that `debian/dot-ghostty-vt/upstream` pins by SHA-256, their
+orbital-ghostty-vt, libghostty-vt as a static library that only
+orbital-terminal's build uses, has no checkout: it is built from the release
+tarballs that `debian/orbital-ghostty-vt/upstream` pins by SHA-256, their
 signatures checked with minisign. Its names and paths are its own, so a
 distribution's libghostty-vt can be installed beside it. The build needs
-`curl`, `minisign` and Zig 0.17 on `PATH`; `debian/dot-ghostty-vt/fetch-zig.sh`
+`curl`, `minisign` and Zig 0.17 on `PATH`; `debian/orbital-ghostty-vt/fetch-zig.sh`
 downloads the pinned Zig and checks it.
 
 `debian/publish.sh trixie-nightly repo/` lays those packages out as the
@@ -58,7 +58,7 @@ with the default GnuPG key.
 ## APT repository
 
 CI builds snapshots of every package each night and publishes them;
-dot-webkit, which takes hours to build, is rebuilt only when its commit or
+orbital-webkit, which takes hours to build, is rebuilt only when its commit or
 its packaging changes:
 
 ```
@@ -66,12 +66,12 @@ sudo curl -fsSLo /etc/apt/keyrings/dot.asc https://download.cutefish.org/debian/
 echo "deb [signed-by=/etc/apt/keyrings/dot.asc] https://download.cutefish.org/debian trixie-nightly main" \
   | sudo tee /etc/apt/sources.list.d/dot.list
 sudo apt update
-sudo apt install dot-desktop
+sudo apt install orbital-desktop
 ```
 
 ## ISO
 
-The ISO installs `dot-desktop` from download.cutefish.org. CI builds it for
+The ISO installs `orbital-desktop` from download.cutefish.org. CI builds it for
 amd64 and arm64 after each package publish; to build it locally for the
 machine's architecture, as root:
 
@@ -81,7 +81,7 @@ iso/build.sh
 
 The live session needs atomic KMS, which the compositor requires. Nouveau
 exposes it only when booted with `nouveau.atomic=1`; the ISO adds it to the
-kernel command line and installs `/etc/modprobe.d/dot-nouveau-atomic.conf`,
+kernel command line and installs `/etc/modprobe.d/orbital-nouveau-atomic.conf`,
 so installed systems keep it.
 
 ## Releasing a version

@@ -1,4 +1,4 @@
-Source: dot-qt-plugins
+Source: orbital-qt-plugins
 Section: devel
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
@@ -18,7 +18,7 @@ Build-Depends: cmake,
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/qt-plugins
 
-Package: dot-qt-plugins
+Package: orbital-qt-plugins
 Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends}

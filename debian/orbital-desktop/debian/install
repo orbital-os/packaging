@@ -1,0 +1,4 @@
+debian/firefox/policies.json etc/firefox/policies
+debian/orbital-nouveau-atomic.conf etc/modprobe.d
+debian/orbital-reef.sources etc/apt/sources.list.d
+debian/orbital-reef.asc usr/share/keyrings

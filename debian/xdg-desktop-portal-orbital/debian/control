@@ -1,0 +1,28 @@
+Source: xdg-desktop-portal-orbital
+Section: x11
+Priority: optional
+Maintainer: Reion Wong <reionwong@gmail.com>
+Build-Depends: cmake,
+               debhelper-compat (= 13),
+               orbital-toolkit,
+               pkg-config,
+               libwayland-bin,
+               libwayland-dev,
+               wayland-protocols (>= 1.39),
+               libdrm-dev,
+               libgbm-dev,
+               libpipewire-0.3-dev,
+               libsystemd-dev
+Standards-Version: 4.7.2
+Homepage: https://github.com/dot-linux/xdg-desktop-portal-dot
+
+Package: xdg-desktop-portal-orbital
+Architecture: any
+Depends: xdg-desktop-portal,
+         orbital-toolkit,
+         ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: orbital-compositor
+Description: xdg-desktop-portal backend for Dot
+ File chooser, screenshot, screen cast and the other desktop portals of the
+ Dot desktop, for sandboxed and other applications.

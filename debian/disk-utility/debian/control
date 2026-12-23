@@ -1,16 +1,16 @@
-Source: dot-disk-utility
+Source: orbital-disk-utility
 Section: utils
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               dot-toolkit
+               orbital-toolkit
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/disk-utility
 
-Package: dot-disk-utility
+Package: orbital-disk-utility
 Architecture: any
-Depends: dot-toolkit,
+Depends: orbital-toolkit,
          btrfs-progs,
          dosfstools,
          e2fsprogs,

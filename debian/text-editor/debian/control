@@ -1,19 +1,19 @@
-Source: dot-text-editor
+Source: orbital-text-editor
 Section: editors
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               dot-toolkit,
+               orbital-toolkit,
                libicu-dev,
                libpcre2-dev,
                pkg-config
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/text-editor
 
-Package: dot-text-editor
+Package: orbital-text-editor
 Architecture: any
-Depends: dot-toolkit,
+Depends: orbital-toolkit,
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Dot Text Editor

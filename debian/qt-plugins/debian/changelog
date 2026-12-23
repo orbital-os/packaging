@@ -1,11 +1,11 @@
-dot-qt-plugins (1.0-1) UNRELEASED; urgency=medium
+orbital-qt-plugins (1.0-1) UNRELEASED; urgency=medium
 
   * Move the packaging to https://github.com/dot-linux/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:33 +0800
 
-dot-qt-plugins (0.6) UNRELEASED; urgency=high
+orbital-qt-plugins (0.6) UNRELEASED; urgency=high
 
   * Initial release (Dot)  <reionwong@gmail.com>
 

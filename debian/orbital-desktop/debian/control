@@ -1,0 +1,44 @@
+Source: orbital-desktop
+Section: metapackages
+Priority: optional
+Maintainer: Reion Wong <reionwong@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/dot-linux/packaging
+
+Package: orbital-desktop
+Architecture: all
+Depends: orbital-calculator,
+         orbital-calendar,
+         orbital-clock,
+         orbital-compositor,
+         orbital-core,
+         orbital-disk-utility,
+         orbital-dm,
+         orbital-filemanager,
+         orbital-framework,
+         orbital-icon-theme,
+         orbital-plymouth-theme,
+         orbital-preview,
+         orbital-qt-plugins,
+         orbital-settings,
+         orbital-system-monitor,
+         orbital-terminal,
+         orbital-text-editor,
+         orbital-toolkit,
+         orbital-video-player,
+         orbital-wallpapers,
+         sound-theme-freedesktop,
+         xdg-desktop-portal-orbital,
+         ${misc:Depends}
+Recommends: orbital-computer-use,
+            fonts-inter,
+            fonts-noto-cjk,
+            fonts-noto-color-emoji,
+            fonts-noto-core,
+            fonts-noto-mono
+Description: Dot desktop environment
+ This metapackage installs the complete Dot desktop: the compositor and
+ shell, the display manager, the system components and the applications.
+ It also makes Firefox show its menus in the global menu bar by default.

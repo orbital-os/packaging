@@ -1,6 +1,6 @@
 # Desktop
-dot-desktop
-dot-computer-use
+orbital-desktop
+orbital-computer-use
 xwayland
 xdg-user-dirs
 
@@ -121,7 +121,7 @@ chromium-sandbox
 fastfetch
 
 # Installer, with the boot loader programs it puts on the disk
-dot-installer
+orbital-installer
 efibootmgr
 os-prober
 shim-signed

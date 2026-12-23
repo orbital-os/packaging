@@ -4,7 +4,7 @@ set -e
 
 if [ "$1" = configure ]; then
 	if ! grep -q '^Theme=' /etc/plymouth/plymouthd.conf 2>/dev/null; then
-		plymouth-set-default-theme dot-logo
+		plymouth-set-default-theme orbital-logo
 	fi
 
 	if command -v update-initramfs >/dev/null 2>&1; then

@@ -1,0 +1,41 @@
+Source: orbital-core
+Section: devel
+Priority: optional
+Maintainer: Reion Wong <reionwong@gmail.com>
+Build-Depends: cmake (>= 3.22),
+               debhelper-compat (= 13),
+               orbital-toolkit,
+               orbital-framework,
+               pkg-config,
+               libwayland-bin,
+               libwayland-dev,
+               wayland-protocols (>= 1.39),
+               libavcodec-dev,
+               libavformat-dev,
+               libavutil-dev,
+               libswscale-dev,
+               libva-dev,
+               libdrm-dev,
+               libgbm-dev,
+               libsystemd-dev,
+               libfontconfig-dev,
+               libicu-dev,
+               libpipewire-0.3-dev,
+               libspa-0.2-dev
+Standards-Version: 4.7.2
+Homepage: https://github.com/dot-linux/dot-core
+
+Package: orbital-core
+Architecture: any
+Depends: accountsservice,
+         acl,
+         packagekit,
+         polkitd,
+         gsettings-desktop-schemas,
+         orbital-toolkit,
+         orbital-framework,
+         ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: va-driver-all | va-driver,
+            systemd-coredump
+Description: Dot System Components

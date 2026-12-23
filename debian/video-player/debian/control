@@ -1,19 +1,19 @@
-Source: dot-video-player
+Source: orbital-video-player
 Section: video
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               dot-toolkit,
+               orbital-toolkit,
                libicu-dev,
                libmpv-dev (>= 0.35),
                pkg-config
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/video-player
 
-Package: dot-video-player
+Package: orbital-video-player
 Architecture: any
-Depends: dot-toolkit,
+Depends: orbital-toolkit,
          libmpv2,
          ${misc:Depends},
          ${shlibs:Depends}

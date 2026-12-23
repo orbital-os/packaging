@@ -2,7 +2,7 @@
 set -e
 
 if [ "$1" = "remove" ] || [ "$1" = "deconfigure" ]; then
-    update-alternatives --remove x-terminal-emulator /usr/bin/dot-terminal
+    update-alternatives --remove x-terminal-emulator /usr/bin/orbital-terminal
 fi
 
 #DEBHELPER#

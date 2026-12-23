@@ -40,7 +40,7 @@ if [[ ! -f "$ISO" ]]; then
     exit 1
 fi
 
-NAME="${1:-dot-debian-13-$ARCH}"
+NAME="${1:-orbital-debian-13-$ARCH}"
 mv "$ISO" "$NAME.iso"
 if [[ -f "live-image-$ARCH.packages" ]]; then
     mv "live-image-$ARCH.packages" "$NAME.packages"

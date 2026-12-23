@@ -1,11 +1,11 @@
-dot-filemanager (1.0-1) UNRELEASED; urgency=medium
+orbital-filemanager (1.0-1) UNRELEASED; urgency=medium
 
   * Move the packaging to https://github.com/dot-linux/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:34 +0800
 
-dot-filemanager (0.8) UNRELEASED; urgency=high
+orbital-filemanager (0.8) UNRELEASED; urgency=high
 
   * Initial release (Dot)  <reionwong@gmail.com>
 

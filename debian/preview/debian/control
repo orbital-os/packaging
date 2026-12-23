@@ -1,21 +1,21 @@
-Source: dot-preview
+Source: orbital-preview
 Section: graphics
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               dot-toolkit,
-               dot-framework,
+               orbital-toolkit,
+               orbital-framework,
                gettext,
                libpng-dev,
                pkg-config
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/preview
 
-Package: dot-preview
+Package: orbital-preview
 Architecture: any
-Depends: dot-toolkit,
-         dot-framework,
+Depends: orbital-toolkit,
+         orbital-framework,
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Dot Preview

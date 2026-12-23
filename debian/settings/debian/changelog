@@ -1,23 +1,23 @@
-dot-settings (1.0-1) UNRELEASED; urgency=medium
+orbital-settings (1.0-1) UNRELEASED; urgency=medium
 
   * Move the packaging to https://github.com/dot-linux/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:34 +0800
 
-dot-settings (0.8) UNRELEASED; urgency=high
+orbital-settings (0.8) UNRELEASED; urgency=high
 
   * Update <reionwong@gmail.com>
 
  -- Reion Wong <reionwong@gmail.com>  Sat, 29 Jan 2022 03:24:55 +0800
 
-dot-settings (0.5.1) UNRELEASED; urgency=high
+orbital-settings (0.5.1) UNRELEASED; urgency=high
 
   * Update <reionwong@gmail.com>
 
  -- Reion Wong <reionwong@gmail.com>  Sat, 09 Oct 2021 11:01:00 +0800
 
-dot-settings (0.5) UNRELEASED; urgency=high
+orbital-settings (0.5) UNRELEASED; urgency=high
 
   * Initial release Dot <reionwong@gmail.com>
 

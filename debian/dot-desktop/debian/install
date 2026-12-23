@@ -1,4 +1,0 @@
-debian/firefox/policies.json etc/firefox/policies
-debian/dot-nouveau-atomic.conf etc/modprobe.d
-debian/dot-reef.sources etc/apt/sources.list.d
-debian/dot-reef.asc usr/share/keyrings

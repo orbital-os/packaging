@@ -1,4 +1,4 @@
-Source: dot-plymouth-theme
+Source: orbital-plymouth-theme
 Section: misc
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
@@ -7,7 +7,7 @@ Standards-Version: 4.7.2
 Rules-Requires-Root: no
 Homepage: https://github.com/dot-linux/plymouth-theme
 
-Package: dot-plymouth-theme
+Package: orbital-plymouth-theme
 Architecture: all
 Depends: plymouth,
          plymouth-label,

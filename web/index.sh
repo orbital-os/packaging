@@ -8,7 +8,7 @@ set -Eeuo pipefail
 
 FINGERPRINT="5F52 7F0C B976 4BA0 AF99  BAE5 F4A4 30BC 9E10 91A7"
 BLOG="https://cutefish.org/blog/how-dot-is-built/"
-VERSION="$(awk '$1 == "dot-desktop" { print $2 }' "$(dirname "$0")/../versions")"
+VERSION="$(awk '$1 == "orbital-desktop" { print $2 }' "$(dirname "$0")/../versions")"
 
 header() {
   cat << EOF
@@ -120,7 +120,7 @@ gpg --show-keys /etc/apt/keyrings/dot.asc
 echo "deb [signed-by=/etc/apt/keyrings/dot.asc] https://download.cutefish.org/debian trixie-nightly main" \\
   | sudo tee /etc/apt/sources.list.d/dot.list
 sudo apt update
-sudo apt install dot-desktop</code></pre>
+sudo apt install orbital-desktop</code></pre>
 
 <h2>Signing key</h2>
 <pre><code>Dot Archive &lt;reionwong@gmail.com&gt;

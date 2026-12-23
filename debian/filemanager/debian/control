@@ -1,11 +1,11 @@
-Source: dot-filemanager
+Source: orbital-filemanager
 Section: devel
 Priority: optional
 Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: cmake,
                debhelper-compat (= 13),
-               dot-toolkit,
-               dot-framework,
+               orbital-toolkit,
+               orbital-framework,
                libarchive-dev,
                libbz2-dev,
                libfuse3-dev,
@@ -22,13 +22,13 @@ Build-Depends: cmake,
 Standards-Version: 4.7.2
 Homepage: https://github.com/dot-linux/filemanager
 
-Package: dot-filemanager
+Package: orbital-filemanager
 Architecture: any
 Depends: udisks2,
          eject,
          fuse3,
-         dot-toolkit,
-         dot-framework,
+         orbital-toolkit,
+         orbital-framework,
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Dot File Manager
