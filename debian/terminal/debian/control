@@ -10,7 +10,7 @@ Build-Depends: cmake,
                libxkbcommon-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/terminal
+Homepage: https://github.com/orbital-os/terminal
 
 Package: orbital-terminal
 Architecture: any

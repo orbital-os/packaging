@@ -66,8 +66,8 @@ footer() {
   cat << EOF
 <footer>
 Built and published by
-<a href="https://github.com/dot-linux/packaging/actions">GitHub Actions</a>
-from <a href="https://github.com/dot-linux/packaging">dot-linux/packaging</a>.
+<a href="https://github.com/orbital-os/packaging/actions">GitHub Actions</a>
+from <a href="https://github.com/orbital-os/packaging">orbital-os/packaging</a>.
 See <a href="$BLOG">how Dot packages are built</a>.
 </footer>
 </main>
@@ -107,7 +107,7 @@ EOF
 workflow and not changed since, with the
 <a href="https://cli.github.com/">GitHub CLI</a> 2.49 or later:</p>
 <pre><code>sha256sum -c NAME.iso.sha256
-gh attestation verify NAME.iso --repo dot-linux/packaging</code></pre>
+gh attestation verify NAME.iso --repo orbital-os/packaging</code></pre>
 <p><a href="/iso/nightly/LATEST-amd64">LATEST-amd64</a> and
 <a href="/iso/nightly/LATEST-arm64">LATEST-arm64</a> always name the newest ISO,
 for scripts.</p>
@@ -132,7 +132,7 @@ ed25519, fingerprint $FINGERPRINT</code></pre>
 project the newest build used, and
 <a href="/debian/dists/trixie-nightly/SHA256SUMS">SHA256SUMS</a> the checksum of every
 file it made. Each file also has a
-<a href="https://github.com/dot-linux/packaging/attestations">build provenance attestation</a>.</p>
+<a href="https://github.com/orbital-os/packaging/attestations">build provenance attestation</a>.</p>
 EOF
   footer
 }

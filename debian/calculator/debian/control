@@ -6,7 +6,7 @@ Build-Depends: cmake,
                debhelper-compat (= 13),
                orbital-toolkit
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/calculator
+Homepage: https://github.com/orbital-os/calculator
 
 Package: orbital-calculator
 Architecture: any

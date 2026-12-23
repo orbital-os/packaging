@@ -5,7 +5,7 @@ Maintainer: Reion Wong <reionwong@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.2
 Rules-Requires-Root: no
-Homepage: https://github.com/dot-linux/plymouth-theme
+Homepage: https://github.com/orbital-os/plymouth-theme
 
 Package: orbital-plymouth-theme
 Architecture: all

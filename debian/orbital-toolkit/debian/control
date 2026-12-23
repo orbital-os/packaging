@@ -29,7 +29,7 @@ Build-Depends: cmake,
                libheif-dev,
                libjxl-dev
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/orbital-toolkit
+Homepage: https://github.com/orbital-os/orbital-toolkit
 
 Package: orbital-toolkit
 Architecture: any

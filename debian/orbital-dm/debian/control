@@ -8,7 +8,7 @@ Build-Depends: cmake (>= 3.22),
                libpam0g-dev,
                libsystemd-dev
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/orbital-dm
+Homepage: https://github.com/orbital-os/orbital-dm
 
 Package: orbital-dm
 Architecture: any

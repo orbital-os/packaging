@@ -6,7 +6,7 @@ Build-Depends: cmake,
                debhelper-compat (= 13),
                orbital-toolkit
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/disk-utility
+Homepage: https://github.com/orbital-os/disk-utility
 
 Package: orbital-disk-utility
 Architecture: any

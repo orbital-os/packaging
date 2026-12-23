@@ -14,7 +14,7 @@ Build-Depends: cmake,
                libpipewire-0.3-dev,
                libsystemd-dev
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/xdg-desktop-portal-orbital
+Homepage: https://github.com/orbital-os/xdg-desktop-portal-orbital
 
 Package: xdg-desktop-portal-orbital
 Architecture: any

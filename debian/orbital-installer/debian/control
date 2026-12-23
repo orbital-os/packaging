@@ -7,7 +7,7 @@ Build-Depends: cmake,
                orbital-toolkit,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/orbital-installer
+Homepage: https://github.com/orbital-os/orbital-installer
 
 Package: orbital-installer
 Architecture: any

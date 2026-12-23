@@ -17,7 +17,7 @@ Build-Depends: cmake,
                libxkbcommon-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/settings
+Homepage: https://github.com/orbital-os/settings
 
 Package: orbital-settings
 Architecture: any

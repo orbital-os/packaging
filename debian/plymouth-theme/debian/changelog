@@ -1,6 +1,6 @@
 orbital-plymouth-theme (1.0-1) UNRELEASED; urgency=medium
 
-  * Move the packaging to https://github.com/dot-linux/packaging.
+  * Move the packaging to https://github.com/orbital-os/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Wed, 28 Oct 2026 09:50:00 +0800

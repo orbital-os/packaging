@@ -8,7 +8,7 @@ Build-Depends:
     debhelper-compat (= 13),
     gtk-update-icon-cache
 Rules-Requires-Root: no
-Homepage: https://github.com/dot-linux/icons
+Homepage: https://github.com/orbital-os/icons
 
 Package: orbital-icon-theme
 Architecture: all

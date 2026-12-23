@@ -1,6 +1,6 @@
 orbital-icon-theme (1.0-1) UNRELEASED; urgency=medium
 
-  * Move the packaging to https://github.com/dot-linux/packaging.
+  * Move the packaging to https://github.com/orbital-os/packaging.
   * Version every Dot package 1.0.
 
  -- Reion Wong <reionwong@gmail.com>  Tue, 20 Oct 2026 07:03:34 +0800

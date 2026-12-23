@@ -10,7 +10,7 @@ Build-Depends: cmake,
                libicu-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/calendar
+Homepage: https://github.com/orbital-os/calendar
 
 Package: orbital-calendar
 Architecture: any

@@ -21,7 +21,7 @@ Build-Depends: cmake,
                pkg-config,
                zlib1g-dev
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/orbital-framework
+Homepage: https://github.com/orbital-os/orbital-framework
 
 Package: orbital-framework
 Architecture: any

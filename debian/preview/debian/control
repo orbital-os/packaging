@@ -10,7 +10,7 @@ Build-Depends: cmake,
                libpng-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/preview
+Homepage: https://github.com/orbital-os/preview
 
 Package: orbital-preview
 Architecture: any

@@ -9,7 +9,7 @@ Build-Depends: cmake,
                libpcre2-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/text-editor
+Homepage: https://github.com/orbital-os/text-editor
 
 Package: orbital-text-editor
 Architecture: any

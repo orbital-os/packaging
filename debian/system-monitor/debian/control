@@ -8,7 +8,7 @@ Build-Depends: cmake,
                libicu-dev,
                pkg-config
 Standards-Version: 4.7.2
-Homepage: https://github.com/dot-linux/system-monitor
+Homepage: https://github.com/orbital-os/system-monitor
 
 Package: orbital-system-monitor
 Architecture: any
